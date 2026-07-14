@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi 👋, I'm Karan Malhotra
 
-<!--
-**Karan1926/karan1926** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+🎓 B.Tech CSE (Artificial Intelligence & Machine Learning)
+📍 UIET, Kurukshetra University
+💻 Passionate about AI, Machine Learning and Full Stack Development
+🌱 Currently learning Data Structures & Algorithms and Deep Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+- C++
+- Python
+- HTML
+- CSS
+- JavaScript
+- Machine Learning
+- Git & GitHub
+- MySQL
+
+---
+
+## 📂 Projects
+
+🔹 Face Recommendation System
+
+🔹 House Price Prediction
+
+🔹 Amazon Clone
+
+🔹 Weather Search Website
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/karan-malhotra-b804b7377
+- Email: km367431@gmail.com
+
+⭐ Thanks for visiting my profile!
